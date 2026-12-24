@@ -3,7 +3,7 @@
 The directories below contain selected files from the indicated revisions.
 The [project environment](../pyproject.toml) supplies their dependencies.
 [`scripts/models/scaling.py`](../scripts/models/scaling.py) adapts the shared
-[SO3-MLFF TAS layers](https://github.com/jshfu/so3_mlff/blob/1f1d8ad3c492977b2713f386ec2e665ad506270a/so3_mlff/nn/layer/so3former_layer.py)
+[SO3-MLFF TAS layers](https://github.com/jshfu/so3_mlff/blob/9de726165afb140e2482a3df22858439cd576841/so3_mlff/nn/layer/so3former_layer.py)
 to MACE, eSEN and ViSNet.
 
 For models and checkpoints based on these libraries, please use the
@@ -54,6 +54,6 @@ The weights are downloaded from the authors' repository, separately from the cod
 
 The environment installs [kabylda/jax-md, `c7c4f58`](https://github.com/kabylda/jax-md/tree/c7c4f58db4f11a53bfe38bac50bead87ddb5d303)
 directly from Git. This revision supports the neighbor-list cell sizing and
-initial momenta used in the simulations. [`create_nvt_fn`](https://github.com/jshfu/so3_mlff/blob/1f1d8ad3c492977b2713f386ec2e665ad506270a/so3_mlff/inference/jax_md.py)
+initial momenta used in the simulations. [`create_nvt_fn`](https://github.com/jshfu/so3_mlff/blob/9de726165afb140e2482a3df22858439cd576841/so3_mlff/inference/jax_md.py)
 adds the AQP1 driving force to the conservative forces before passing them
 to the thermostat.

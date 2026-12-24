@@ -243,7 +243,7 @@ The [TAS-L](scripts/omol/configs/mace_tas_l.json) configuration sets
 [native](scripts/omol/configs/mace_native.json) MACE product branch with
 an atom-wise update after message aggregation, retaining the skip connection.
 See `MaceTASProduct` in [scaling.py](scripts/models/scaling.py) and
-`SelfInteractionBlock` in [SO3-MLFF](https://github.com/jshfu/so3_mlff/blob/1f1d8ad3c492977b2713f386ec2e665ad506270a/so3_mlff/nn/layer/so3former_layer.py).
+`SelfInteractionBlock` in [SO3-MLFF](https://github.com/jshfu/so3_mlff/blob/9de726165afb140e2482a3df22858439cd576841/so3_mlff/nn/layer/so3former_layer.py).
 
 | Configuration suffix | Atom-wise update | Message width |
 |---|---|---|

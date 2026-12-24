@@ -1895,7 +1895,7 @@ wheels = [
 [[package]]
 name = "so3-mlff"
 version = "0.1.0"
-source = { git = "https://github.com/jshfu/so3_mlff.git?rev=1f1d8ad3c492977b2713f386ec2e665ad506270a#1f1d8ad3c492977b2713f386ec2e665ad506270a" }
+source = { git = "https://github.com/jshfu/so3_mlff.git?rev=9de726165afb140e2482a3df22858439cd576841#9de726165afb140e2482a3df22858439cd576841" }
 dependencies = [
     { name = "ase" },
     { name = "ase-db-backends" },
@@ -2065,7 +2065,7 @@ requires-dist = [
     { name = "pyyaml", marker = "extra == 'benchmark'" },
     { name = "roundmantissa", marker = "extra == 'benchmark'", specifier = "==0.2.1" },
     { name = "scipy", specifier = "==1.17.1" },
-    { name = "so3-mlff", git = "https://github.com/jshfu/so3_mlff.git?rev=1f1d8ad3c492977b2713f386ec2e665ad506270a" },
+    { name = "so3-mlff", git = "https://github.com/jshfu/so3_mlff.git?rev=9de726165afb140e2482a3df22858439cd576841" },
     { name = "torch", marker = "extra == 'benchmark'", specifier = "==2.8.0" },
     { name = "torch-ema", marker = "extra == 'benchmark'", specifier = "==0.3" },
     { name = "torchmetrics", marker = "extra == 'benchmark'", specifier = "==1.9.0" },

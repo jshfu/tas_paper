@@ -8,7 +8,7 @@ license-files = ["LICENSE", "vendor/so3lr/LICENSE", "scripts/aquaporin/charmm36/
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "so3-mlff @ git+https://github.com/jshfu/so3_mlff.git@1f1d8ad3c492977b2713f386ec2e665ad506270a",
+    "so3-mlff @ git+https://github.com/jshfu/so3_mlff.git@9de726165afb140e2482a3df22858439cd576841",
     "ase==3.28.0",
     "numpy==2.3.4",
     "scipy==1.17.1",
