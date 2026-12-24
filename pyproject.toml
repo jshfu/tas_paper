@@ -1,0 +1,62 @@
+[build-system]
+requires = ["hatchling==1.28.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tas-paper"
+license-files = ["LICENSE", "vendor/so3lr/LICENSE", "scripts/aquaporin/charmm36/LICENSE"]
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "so3-mlff @ git+https://github.com/jshfu/so3_mlff.git@1f1d8ad3c492977b2713f386ec2e665ad506270a",
+    "ase==3.28.0",
+    "numpy==2.3.4",
+    "scipy==1.17.1",
+    "h5py==3.16.0",
+    "matplotlib==3.10.8",
+    "jax==0.9.2",
+    "jaxlib==0.9.2",
+    "flax==0.12.5",
+    "optax==0.2.6",
+    "orbax-checkpoint==0.11.30",
+    "e3x==1.0.2",
+    "jax-md @ git+https://github.com/kabylda/jax-md.git@c7c4f58db4f11a53bfe38bac50bead87ddb5d303",
+    "jraph @ git+https://github.com/google-deepmind/jraph.git@51f5990104f7374492f8f3ea1cbc47feb411c69c",
+    "ase-db-backends==0.11.0",
+    "lmdb==1.7.3",
+    "tqdm==4.67.3",
+    "jax-pme @ git+https://github.com/fbruenig/jax-pme@de9a3a9dfeb1f5b635a54a8f277c1ec3ecd2bf6d",
+    "matscipy==1.2.0",
+    "openmm==8.5.2",
+    "mdanalysis==2.10.0",
+    "pymupdf==1.26.7",
+]
+
+[project.optional-dependencies]
+benchmark = [
+    "mlip==0.2.0", "mace-jax==0.2.0", "mace-torch==0.3.14",
+    "cuequivariance==0.10.0", "cuequivariance-jax==0.10.0",
+    "e3nn-jax==0.21.0", "e3j==0.1.0b2", "pydantic==2.12.5",
+    "torch==2.8.0", "e3nn==0.4.4", "torch-ema==0.3", "torchmetrics==1.9.0",
+    "les @ git+https://github.com/ChengUCB/les@c8063fad18e3d59cb4d783e0ed5a1efea8d55b8d",
+    "prettytable", "python-hostlist", "configargparse", "GitPython",
+    "pyyaml", "orjson", "pandas==2.2.3", "gin-config==0.5.0",
+    "roundmantissa==0.2.1", "unique-names-generator==1.0.2", "chex==0.1.91",
+]
+cuda = [
+    "jax[cuda12]==0.9.2",
+    "cuequivariance==0.10.0",
+    "cuequivariance-jax==0.10.0",
+    "cuequivariance-ops-jax-cu13==0.10.0",
+    "openmm[cuda12]==8.5.2",
+]
+
+[tool.uv.sources]
+mlip = { path = "vendor/mlip" }
+mace-jax = { path = "vendor/mace-jax" }
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["scripts", "vendor/so3lr"]

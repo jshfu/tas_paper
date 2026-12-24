@@ -1,0 +1,26 @@
+{
+  "count": 951005,
+  "groups": {
+    "aliphatic side chain": 642962,
+    "alkene": 466085,
+    "phenyl": 389300,
+    "ester": 87210,
+    "hydroxyl": 121487,
+    "lipid tail": 17578,
+    "thioether": 174070,
+    "imidazole": 11125,
+    "indole": 25997,
+    "water": 143858,
+    "peptide backbone": 52794,
+    "phenol OH": 33914,
+    "thiol": 24438,
+    "amide": 31621,
+    "phosphate": 5769,
+    "proline ring": 8287,
+    "glycerol": 1061,
+    "carboxylate": 1445,
+    "C-terminal COO": 1076,
+    "guanidinium": 421,
+    "N-terminal NH3": 140
+  }
+}

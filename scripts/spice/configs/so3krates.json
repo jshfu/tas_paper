@@ -1,0 +1,12 @@
+{
+  "model_config": {
+    "init_function": "init_so3krates",
+    "avg_num_neighbors": 10.0
+  },
+  "training_config": {
+    "stage_two": {
+      "start_epoch": 200,
+      "energy_weight": 0.1
+    }
+  }
+}

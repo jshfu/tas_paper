@@ -1,0 +1,37 @@
+{
+  "biomolecules": {
+    "energy_mae": 0.37792228404626493,
+    "force_mae": 0.007822359472261339,
+    "force_rmse": 0.04346148527080363,
+    "num_structures": 30381,
+    "num_force_components": 13673721
+  },
+  "elytes": {
+    "energy_mae": 0.35907804539067995,
+    "force_mae": 0.02427159780629773,
+    "force_rmse": 11.97274612840591,
+    "num_structures": 85008,
+    "num_force_components": 25589139
+  },
+  "metal_complexes": {
+    "energy_mae": 0.3893006261572808,
+    "force_mae": 0.049420816122877693,
+    "force_rmse": 0.18839589746276184,
+    "num_structures": 9626,
+    "num_force_components": 2046417
+  },
+  "neutral_organics": {
+    "energy_mae": 0.05151160200309621,
+    "force_mae": 0.013175298321833596,
+    "force_rmse": 0.19087572932539174,
+    "num_structures": 27697,
+    "num_force_components": 3715932
+  },
+  "total": {
+    "energy_mae": 0.37263439540790594,
+    "force_mae": 0.021416579249394285,
+    "force_rmse": 9.30478640599758,
+    "num_structures": 138094,
+    "num_force_components": 42369585
+  }
+}

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling==1.28.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mace-jax"
+license-files = ["MIT.md"]
+version = "0.2.0"
+requires-python = ">=3.12"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mace_jax"]
+
+[tool.uv]
+cache-keys = [{ file = "pyproject.toml" }, { file = "mace_jax/**/*.py" }]

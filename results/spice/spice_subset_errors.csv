@@ -1,0 +1,64 @@
+model,subset,source,energy_mae_mev_per_atom,energy_rmse_mev_per_atom,force_mae_mev_per_angstrom,force_rmse_mev_per_angstrom
+SO3krates,test_pubchem,saved predictions,1.6883756850132596,4.1715368755357405,33.26106952573095,61.9389294805743
+SO3krates,test_des370k_monomers,saved predictions,0.9635410955101842,1.460400329189174,14.810755839395528,23.52469510953535
+SO3krates,test_des370k_dimers,saved predictions,0.9142781615568141,1.6166237442321107,13.354491414160341,31.751001616213465
+SO3krates,test_dipeptides,saved predictions,0.7749507858621271,1.0508127375774823,21.959493746362238,33.577330230629514
+SO3krates,test_solvated_amino_acids,saved predictions,1.7477950777117213,2.179117565703007,33.044465245855875,47.360728141792265
+SO3krates,test_water,saved predictions,1.1410053375508966,1.5009597117842712,21.92452514363967,30.3505716666098
+SO3krates,test_qmugs,saved predictions,0.9915898797819244,1.3138235397217684,39.483479065497725,63.1723737030197
+SO3Former S,test_pubchem,saved predictions,1.3941235018275804,3.8936972209280456,17.142937228811174,36.4613837694117
+SO3Former S,test_des370k_monomers,saved predictions,0.8735973812387148,1.146683892361637,7.023291824761775,11.23852311928222
+SO3Former S,test_des370k_dimers,saved predictions,0.6717793607172122,1.1160615389690136,6.734715538442003,16.174187003411326
+SO3Former S,test_dipeptides,saved predictions,0.658549512023837,1.1258744082895564,11.817762033930487,18.156126431835226
+SO3Former S,test_solvated_amino_acids,saved predictions,2.4086545977505893,2.586072592200198,21.20463791765932,30.011423014854945
+SO3Former S,test_water,saved predictions,0.8823397194441174,1.1711448420219481,13.724357370139575,19.025792647074564
+SO3Former S,test_qmugs,saved predictions,0.8400753769064542,1.0606260341064182,20.326521814477694,32.59159268664243
+SO3Former M,test_pubchem,saved predictions,0.5990636078568515,2.894671467717275,7.921519574823304,24.178113811050913
+SO3Former M,test_des370k_monomers,saved predictions,0.6299589597818118,0.7411365468185865,3.0383366530042464,4.991544035896259
+SO3Former M,test_des370k_dimers,saved predictions,0.35695820984395765,0.5908103476876143,3.2022373854026784,7.872133250287437
+SO3Former M,test_dipeptides,saved predictions,0.3574547030161635,0.5496443650799092,5.530609228307604,8.755153619570654
+SO3Former M,test_solvated_amino_acids,saved predictions,1.575764046280028,1.6683970038215246,10.803066080715848,14.766109662236445
+SO3Former M,test_water,saved predictions,0.3614299069942697,0.5018263568617706,7.510112331045601,10.372473667054953
+SO3Former M,test_qmugs,saved predictions,0.4499560388715808,0.6059587775278579,9.774480432196759,16.068283078094357
+SO3Former L,test_pubchem,saved predictions,0.11315393087808241,1.4207401583781705,2.5193535623360246,19.82481189426452
+SO3Former L,test_des370k_monomers,saved predictions,0.2179519257689753,0.24983736374176327,0.8935872872738395,1.4932373531258194
+SO3Former L,test_des370k_dimers,saved predictions,0.11114806087071755,0.2631897041830901,0.9667050211819017,3.1838137282626247
+SO3Former L,test_dipeptides,saved predictions,0.04578546805209301,0.06546781685084367,1.5818617989634136,2.680066677657525
+SO3Former L,test_solvated_amino_acids,saved predictions,0.10467716343306162,0.13612776179287514,3.7063493501626117,5.107850726250148
+SO3Former L,test_water,saved predictions,0.1421661087899925,0.21781123281365614,2.578784440748805,3.665865197599472
+SO3Former L,test_qmugs,saved predictions,0.08150175321405799,0.10676634832887633,3.111873085496467,5.4640998808244845
+MACE-OFF23 S,test_pubchem,https://doi.org/10.1021/jacs.4c07099,1.41,2.74,35.68,61.83
+MACE-OFF23 S,test_des370k_monomers,https://doi.org/10.1021/jacs.4c07099,1.04,1.47,17.63,26.15
+MACE-OFF23 S,test_des370k_dimers,https://doi.org/10.1021/jacs.4c07099,0.98,1.51,16.31,28.48
+MACE-OFF23 S,test_dipeptides,https://doi.org/10.1021/jacs.4c07099,0.84,1.26,25.07,36.97
+MACE-OFF23 S,test_solvated_amino_acids,https://doi.org/10.1021/jacs.4c07099,1.6,1.98,38.56,53.55
+MACE-OFF23 S,test_water,https://doi.org/10.1021/jacs.4c07099,1.67,2.07,28.53,39.33
+MACE-OFF23 S,test_qmugs,https://doi.org/10.1021/jacs.4c07099,1.03,1.28,41.45,62.46
+MACE-OFF23 M,test_pubchem,https://doi.org/10.1021/jacs.4c07099,0.91,2.02,20.57,40.51
+MACE-OFF23 M,test_des370k_monomers,https://doi.org/10.1021/jacs.4c07099,0.63,0.9,9.36,14.31
+MACE-OFF23 M,test_des370k_dimers,https://doi.org/10.1021/jacs.4c07099,0.58,0.91,9.02,16.81
+MACE-OFF23 M,test_dipeptides,https://doi.org/10.1021/jacs.4c07099,0.52,0.85,14.27,22.25
+MACE-OFF23 M,test_solvated_amino_acids,https://doi.org/10.1021/jacs.4c07099,1.21,1.55,23.26,32.19
+MACE-OFF23 M,test_water,https://doi.org/10.1021/jacs.4c07099,0.76,0.99,15.27,21.4
+MACE-OFF23 M,test_qmugs,https://doi.org/10.1021/jacs.4c07099,0.69,0.89,23.58,36.73
+MACE-OFF23 L,test_pubchem,https://doi.org/10.1021/jacs.4c07099,0.88,2.48,14.75,33.34
+MACE-OFF23 L,test_des370k_monomers,https://doi.org/10.1021/jacs.4c07099,0.59,0.84,6.58,10.27
+MACE-OFF23 L,test_des370k_dimers,https://doi.org/10.1021/jacs.4c07099,0.54,0.87,6.62,12.81
+MACE-OFF23 L,test_dipeptides,https://doi.org/10.1021/jacs.4c07099,0.42,0.7,10.19,16.19
+MACE-OFF23 L,test_solvated_amino_acids,https://doi.org/10.1021/jacs.4c07099,0.98,1.32,19.43,26.91
+MACE-OFF23 L,test_water,https://doi.org/10.1021/jacs.4c07099,0.83,0.99,13.57,18.78
+MACE-OFF23 L,test_qmugs,https://doi.org/10.1021/jacs.4c07099,0.45,0.58,16.93,27.17
+eSEN-3.2M,test_pubchem,https://arxiv.org/html/2502.12147v2#S6.T5,0.22,,6.1,
+eSEN-3.2M,test_des370k_monomers,https://arxiv.org/html/2502.12147v2#S6.T5,0.17,,1.85,
+eSEN-3.2M,test_des370k_dimers,https://arxiv.org/html/2502.12147v2#S6.T5,0.2,,2.77,
+eSEN-3.2M,test_dipeptides,https://arxiv.org/html/2502.12147v2#S6.T5,0.1,,3.04,
+eSEN-3.2M,test_solvated_amino_acids,https://arxiv.org/html/2502.12147v2#S6.T5,0.3,,5.76,
+eSEN-3.2M,test_water,https://arxiv.org/html/2502.12147v2#S6.T5,0.24,,3.88,
+eSEN-3.2M,test_qmugs,https://arxiv.org/html/2502.12147v2#S6.T5,0.16,,5.7,
+eSEN-6.5M,test_pubchem,https://arxiv.org/html/2502.12147v2#S6.T5,0.15,,4.21,
+eSEN-6.5M,test_des370k_monomers,https://arxiv.org/html/2502.12147v2#S6.T5,0.13,,1.24,
+eSEN-6.5M,test_des370k_dimers,https://arxiv.org/html/2502.12147v2#S6.T5,0.15,,2.12,
+eSEN-6.5M,test_dipeptides,https://arxiv.org/html/2502.12147v2#S6.T5,0.07,,2.0,
+eSEN-6.5M,test_solvated_amino_acids,https://arxiv.org/html/2502.12147v2#S6.T5,0.25,,3.68,
+eSEN-6.5M,test_water,https://arxiv.org/html/2502.12147v2#S6.T5,0.15,,2.5,
+eSEN-6.5M,test_qmugs,https://arxiv.org/html/2502.12147v2#S6.T5,0.12,,3.78,

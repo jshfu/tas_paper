@@ -1,0 +1,920 @@
+{
+  "sample": {
+    "n_sample": 138101
+  },
+  "models": {
+    "gsa384": {
+      "label": "GSA W384",
+      "block_order": [
+        "SI"
+      ],
+      "tp_channels": null,
+      "force_mae_mev_per_angstrom": 23.580922051534248,
+      "energy_mae_mev_per_atom": 3.891657226917708,
+      "force_rmse_mev_per_angstrom": 85.60641549147411,
+      "energy_rmse_mev_per_atom": 18.835215186416814
+    },
+    "gsa512": {
+      "label": "GSA W512",
+      "block_order": [
+        "SI"
+      ],
+      "tp_channels": null,
+      "force_mae_mev_per_angstrom": 23.32518057998051,
+      "energy_mae_mev_per_atom": 3.78204747752884,
+      "force_rmse_mev_per_angstrom": 85.07279513463524,
+      "energy_rmse_mev_per_atom": 18.045177406219295
+    },
+    "two136": {
+      "label": "Two GTC W136",
+      "block_order": [
+        "TP",
+        "TP"
+      ],
+      "tp_channels": 136,
+      "force_mae_mev_per_angstrom": 23.60836068276484,
+      "energy_mae_mev_per_atom": 4.293323999424271,
+      "force_rmse_mev_per_angstrom": 86.87331176814061,
+      "energy_rmse_mev_per_atom": 20.001913800107726
+    },
+    "two196": {
+      "label": "Two GTC W196",
+      "block_order": [
+        "TP",
+        "TP"
+      ],
+      "tp_channels": 196,
+      "force_mae_mev_per_angstrom": 21.764522411605572,
+      "energy_mae_mev_per_atom": 3.885300378294818,
+      "force_rmse_mev_per_angstrom": 83.36932433449114,
+      "energy_rmse_mev_per_atom": 18.046785874279983
+    },
+    "two256": {
+      "label": "Two GTC W256",
+      "block_order": [
+        "TP",
+        "TP"
+      ],
+      "tp_channels": 256,
+      "force_mae_mev_per_angstrom": 20.69450818286552,
+      "energy_mae_mev_per_atom": 3.792409086578029,
+      "force_rmse_mev_per_angstrom": 81.37755581686412,
+      "energy_rmse_mev_per_atom": 19.776750519615796
+    },
+    "gsa1024": {
+      "label": "GSA W1024",
+      "block_order": [
+        "SI"
+      ],
+      "tp_channels": null,
+      "force_mae_mev_per_angstrom": 22.106048401027085,
+      "energy_mae_mev_per_atom": 3.709216383843767,
+      "force_rmse_mev_per_angstrom": 83.09052282001417,
+      "energy_rmse_mev_per_atom": 17.837459122441217
+    },
+    "tas_sep": {
+      "label": "TAS, separate MLPs",
+      "block_order": [
+        "TP",
+        "SI",
+        "TP"
+      ],
+      "tp_channels": 48,
+      "force_mae_mev_per_angstrom": 22.733176531874644,
+      "energy_mae_mev_per_atom": 3.988141499168898,
+      "force_rmse_mev_per_angstrom": 85.52303699774221,
+      "energy_rmse_mev_per_atom": 19.584313501790103
+    },
+    "tas_base": {
+      "label": "TAS GTC48 / GSA112",
+      "block_order": [
+        "TP",
+        "SI",
+        "TP"
+      ],
+      "tp_channels": 48,
+      "force_mae_mev_per_angstrom": 21.140455063987233,
+      "energy_mae_mev_per_atom": 3.6255622871504483,
+      "force_rmse_mev_per_angstrom": 81.19252715691267,
+      "energy_rmse_mev_per_atom": 18.475555080080465
+    },
+    "single288": {
+      "label": "Single GTC W288, mixing",
+      "block_order": [
+        "TP"
+      ],
+      "tp_channels": 288,
+      "force_mae_mev_per_angstrom": 22.8791530137318,
+      "energy_mae_mev_per_atom": 4.174376382120826,
+      "force_rmse_mev_per_angstrom": 86.36028868292122,
+      "energy_rmse_mev_per_atom": 19.73566110775363
+    },
+    "single384": {
+      "label": "Single GTC W384, mixing",
+      "block_order": [
+        "TP"
+      ],
+      "tp_channels": 384,
+      "force_mae_mev_per_angstrom": 21.732239525328737,
+      "energy_mae_mev_per_atom": 3.9044583892427305,
+      "force_rmse_mev_per_angstrom": 83.73834732770233,
+      "energy_rmse_mev_per_atom": 18.283840976974137
+    },
+    "single512": {
+      "label": "Single GTC W512, mixing",
+      "block_order": [
+        "TP"
+      ],
+      "tp_channels": 512,
+      "force_mae_mev_per_angstrom": 20.46674196680106,
+      "energy_mae_mev_per_atom": 3.64363702191477,
+      "force_rmse_mev_per_angstrom": 81.67706819262891,
+      "energy_rmse_mev_per_atom": 17.45324426627537
+    },
+    "tas_tp136": {
+      "label": "TAS GTC136 / GSA112",
+      "block_order": [
+        "TP",
+        "SI",
+        "TP"
+      ],
+      "tp_channels": 136,
+      "force_mae_mev_per_angstrom": 19.67832785374467,
+      "energy_mae_mev_per_atom": 3.4140995844818605,
+      "force_rmse_mev_per_angstrom": 78.09595687140018,
+      "energy_rmse_mev_per_atom": 17.578003195646954
+    },
+    "single544_no_mix": {
+      "label": "Single GTC W544, no mixing",
+      "block_order": [
+        "TP"
+      ],
+      "tp_channels": 544,
+      "force_mae_mev_per_angstrom": 24.05014466550021,
+      "energy_mae_mev_per_atom": 4.212735439301825,
+      "force_rmse_mev_per_angstrom": 88.77772867408106,
+      "energy_rmse_mev_per_atom": 19.073810087349393
+    },
+    "single1024_no_mix": {
+      "label": "Single GTC W1024, no mixing",
+      "block_order": [
+        "TP"
+      ],
+      "tp_channels": 1024,
+      "force_mae_mev_per_angstrom": 22.223525959061206,
+      "energy_mae_mev_per_atom": 3.9445779336950526,
+      "force_rmse_mev_per_angstrom": 84.71670393285874,
+      "energy_rmse_mev_per_atom": 19.578317435115668
+    },
+    "tas_half": {
+      "label": "TAS: narrow GSA, half ranks",
+      "block_order": [
+        "TP",
+        "SI",
+        "TP"
+      ],
+      "tp_channels": 48,
+      "force_mae_mev_per_angstrom": 23.58616007218196,
+      "energy_mae_mev_per_atom": 4.185901049262698,
+      "force_rmse_mev_per_angstrom": 86.06666642995512,
+      "energy_rmse_mev_per_atom": 19.425863990264034
+    }
+  },
+  "timings": {
+    "models": {
+      "gsa384": {
+        "mean_us_per_atom": 1.9331964259409204,
+        "std_us_per_atom": 0.0007982607979777067,
+        "num_params": 4019272
+      },
+      "gsa512": {
+        "mean_us_per_atom": 2.039290681669984,
+        "std_us_per_atom": 0.0021754542206775893,
+        "num_params": 5117384
+      },
+      "two136": {
+        "mean_us_per_atom": 2.064129471275877,
+        "std_us_per_atom": 0.0012860323164285308,
+        "num_params": 1223816
+      },
+      "two196": {
+        "mean_us_per_atom": 2.4781066154125875,
+        "std_us_per_atom": 0.018144450507959667,
+        "num_params": 1928696
+      },
+      "two256": {
+        "mean_us_per_atom": 2.711024968432978,
+        "std_us_per_atom": 0.0030826600282701463,
+        "num_params": 2849576
+      },
+      "gsa1024": {
+        "mean_us_per_atom": 2.5138014982521284,
+        "std_us_per_atom": 0.0023441028138256265,
+        "num_params": 9509832
+      },
+      "tas_sep": {
+        "mean_us_per_atom": 2.0686216998200884,
+        "std_us_per_atom": 0.005341102892173445,
+        "num_params": 2438408
+      },
+      "tas_base": {
+        "mean_us_per_atom": 2.0293233766837457,
+        "std_us_per_atom": 0.011700344179161274,
+        "num_params": 1891352
+      },
+      "tas_half": {
+        "mean_us_per_atom": 1.86985052084621,
+        "std_us_per_atom": 0.0008839198776870338,
+        "num_params": 1057976
+      },
+      "single288": {
+        "mean_us_per_atom": 2.0917407571011957,
+        "std_us_per_atom": 0.0075044388045806525,
+        "num_params": 1920488
+      },
+      "single384": {
+        "mean_us_per_atom": 2.3747838499173834,
+        "std_us_per_atom": 0.0022361532775910637,
+        "num_params": 2971688
+      },
+      "single512": {
+        "mean_us_per_atom": 2.943649070675363,
+        "std_us_per_atom": 0.016935417750538792,
+        "num_params": 4803368
+      },
+      "tas_tp136": {
+        "mean_us_per_atom": 2.512021909786176,
+        "std_us_per_atom": 0.001607762051773709,
+        "num_params": 2534456
+      },
+      "single544_no_mix": {
+        "mean_us_per_atom": 2.0788279263782097,
+        "std_us_per_atom": 0.002632247520093259,
+        "num_params": 1786856
+      },
+      "single1024_no_mix": {
+        "mean_us_per_atom": 2.8500461377172033,
+        "std_us_per_atom": 0.0005430720211630606,
+        "num_params": 4462376
+      }
+    }
+  },
+  "width_series": [
+    {
+      "label": "TAS: GTC width",
+      "members": [
+        "tas_base",
+        "tas_tp136"
+      ],
+      "width_key": "tp_hidden_channels"
+    },
+    {
+      "label": "GSA only",
+      "members": [
+        "gsa384",
+        "gsa512",
+        "gsa1024"
+      ],
+      "width_key": "interaction_dimension"
+    },
+    {
+      "label": "Two GTCs",
+      "members": [
+        "two136",
+        "two196",
+        "two256"
+      ],
+      "width_key": "node_refinement_channels"
+    },
+    {
+      "label": "Single GTC, mixing",
+      "members": [
+        "single288",
+        "single384",
+        "single512"
+      ],
+      "width_key": "node_refinement_channels"
+    },
+    {
+      "label": "Single GTC, no mixing",
+      "members": [
+        "single544_no_mix",
+        "single1024_no_mix"
+      ],
+      "width_key": "node_refinement_channels"
+    }
+  ],
+  "configs": {
+    "gsa384": {
+      "eq_low_rank_dimensions": [
+        12,
+        8,
+        4
+      ],
+      "eq_low_rank_dimensions_out": [
+        12,
+        8,
+        4
+      ],
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "dynamic_si",
+      "node_refinement_channels": null,
+      "node_refinement_bilinear_implementation": "legacy",
+      "node_refinement_bilinear_symmetric": false,
+      "node_refinement_bilinear_channel_mix": false,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "gsa512": {
+      "eq_low_rank_dimensions": [
+        12,
+        8,
+        4
+      ],
+      "eq_low_rank_dimensions_out": [
+        12,
+        8,
+        4
+      ],
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 512,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "dynamic_si",
+      "node_refinement_channels": null,
+      "node_refinement_bilinear_implementation": "legacy",
+      "node_refinement_bilinear_symmetric": false,
+      "node_refinement_bilinear_channel_mix": false,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "two136": {
+      "eq_low_rank_dimensions": null,
+      "eq_low_rank_dimensions_out": null,
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "bilinear_tp",
+      "node_refinement_channels": 136,
+      "node_refinement_bilinear_implementation": "simple",
+      "node_refinement_bilinear_symmetric": true,
+      "node_refinement_bilinear_channel_mix": true,
+      "node_refinement_bilinear_num_layers": 2,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "two196": {
+      "eq_low_rank_dimensions": null,
+      "eq_low_rank_dimensions_out": null,
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "bilinear_tp",
+      "node_refinement_channels": 196,
+      "node_refinement_bilinear_implementation": "simple",
+      "node_refinement_bilinear_symmetric": true,
+      "node_refinement_bilinear_channel_mix": true,
+      "node_refinement_bilinear_num_layers": 2,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "two256": {
+      "eq_low_rank_dimensions": null,
+      "eq_low_rank_dimensions_out": null,
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "bilinear_tp",
+      "node_refinement_channels": 256,
+      "node_refinement_bilinear_implementation": "simple",
+      "node_refinement_bilinear_symmetric": true,
+      "node_refinement_bilinear_channel_mix": true,
+      "node_refinement_bilinear_num_layers": 2,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "gsa1024": {
+      "eq_low_rank_dimensions": [
+        12,
+        8,
+        4
+      ],
+      "eq_low_rank_dimensions_out": [
+        12,
+        8,
+        4
+      ],
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 1024,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "dynamic_si",
+      "node_refinement_channels": null,
+      "node_refinement_bilinear_implementation": "legacy",
+      "node_refinement_bilinear_symmetric": false,
+      "node_refinement_bilinear_channel_mix": false,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "tas_sep": {
+      "eq_low_rank_dimensions": [
+        12,
+        8,
+        4
+      ],
+      "eq_low_rank_dimensions_out": [
+        12,
+        8,
+        4
+      ],
+      "iv_low_rank_dimension": 8,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": true,
+      "iv_dynamic_block_count": 16,
+      "node_refinement": "dynamic_si",
+      "node_refinement_channels": null,
+      "node_refinement_bilinear_implementation": "legacy",
+      "node_refinement_bilinear_symmetric": false,
+      "node_refinement_bilinear_channel_mix": false,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": 48,
+      "tp_symmetric": true,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "tas_base": {
+      "eq_low_rank_dimensions": [
+        12,
+        8,
+        4
+      ],
+      "eq_low_rank_dimensions_out": [
+        12,
+        8,
+        4
+      ],
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 112,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "dynamic_si",
+      "node_refinement_channels": null,
+      "node_refinement_bilinear_implementation": "legacy",
+      "node_refinement_bilinear_symmetric": false,
+      "node_refinement_bilinear_channel_mix": false,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": 48,
+      "tp_symmetric": true,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "tas_half": {
+      "eq_low_rank_dimensions": [
+        6,
+        4,
+        2
+      ],
+      "eq_low_rank_dimensions_out": [
+        6,
+        4,
+        2
+      ],
+      "iv_low_rank_dimension": 3,
+      "interaction_dimension": 48,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "dynamic_si",
+      "node_refinement_channels": null,
+      "node_refinement_bilinear_implementation": "legacy",
+      "node_refinement_bilinear_symmetric": false,
+      "node_refinement_bilinear_channel_mix": false,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": 48,
+      "tp_symmetric": true,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "single288": {
+      "eq_low_rank_dimensions": null,
+      "eq_low_rank_dimensions_out": null,
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "bilinear_tp",
+      "node_refinement_channels": 288,
+      "node_refinement_bilinear_implementation": "simple",
+      "node_refinement_bilinear_symmetric": true,
+      "node_refinement_bilinear_channel_mix": true,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "single384": {
+      "eq_low_rank_dimensions": null,
+      "eq_low_rank_dimensions_out": null,
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "bilinear_tp",
+      "node_refinement_channels": 384,
+      "node_refinement_bilinear_implementation": "simple",
+      "node_refinement_bilinear_symmetric": true,
+      "node_refinement_bilinear_channel_mix": true,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "single512": {
+      "eq_low_rank_dimensions": null,
+      "eq_low_rank_dimensions_out": null,
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "bilinear_tp",
+      "node_refinement_channels": 512,
+      "node_refinement_bilinear_implementation": "simple",
+      "node_refinement_bilinear_symmetric": true,
+      "node_refinement_bilinear_channel_mix": true,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "tas_tp136": {
+      "eq_low_rank_dimensions": [
+        12,
+        8,
+        4
+      ],
+      "eq_low_rank_dimensions_out": [
+        12,
+        8,
+        4
+      ],
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 112,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "dynamic_si",
+      "node_refinement_channels": null,
+      "node_refinement_bilinear_implementation": "legacy",
+      "node_refinement_bilinear_symmetric": false,
+      "node_refinement_bilinear_channel_mix": false,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": 136,
+      "tp_symmetric": true,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "single544_no_mix": {
+      "eq_low_rank_dimensions": null,
+      "eq_low_rank_dimensions_out": null,
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "bilinear_tp",
+      "node_refinement_channels": 544,
+      "node_refinement_bilinear_implementation": "simple",
+      "node_refinement_bilinear_symmetric": true,
+      "node_refinement_bilinear_channel_mix": false,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    },
+    "single1024_no_mix": {
+      "eq_low_rank_dimensions": null,
+      "eq_low_rank_dimensions_out": null,
+      "iv_low_rank_dimension": 6,
+      "interaction_dimension": 384,
+      "self_interaction_separate_mlps": false,
+      "iv_dynamic_block_count": 6,
+      "node_refinement": "bilinear_tp",
+      "node_refinement_channels": 1024,
+      "node_refinement_bilinear_implementation": "simple",
+      "node_refinement_bilinear_symmetric": true,
+      "node_refinement_bilinear_channel_mix": false,
+      "node_refinement_bilinear_num_layers": 1,
+      "tp_hidden_channels": null,
+      "tp_symmetric": false,
+      "num_layers": 3,
+      "num_features": 96,
+      "degree_dimensions": [
+        24,
+        16,
+        8
+      ],
+      "degrees": [
+        1,
+        2,
+        3
+      ],
+      "cutoff": 5.0,
+      "cutoff_fn": "cosine",
+      "radial_basis_fn": "physnet",
+      "num_radial_basis_fn": 32,
+      "use_charge_embed": true,
+      "use_spin_embed": true,
+      "use_les": false,
+      "use_zbl_repulsion": false,
+      "tp_channel_mix_before_gate": true
+    }
+  }
+}

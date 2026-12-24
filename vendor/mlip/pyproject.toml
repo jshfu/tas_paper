@@ -1,0 +1,15 @@
+# Modified for the TAS paper: package the selected MLIP modules with Hatchling.
+[build-system]
+requires = ["hatchling==1.28.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mlip"
+version = "0.2.0"
+requires-python = ">=3.12"
+
+[tool.hatch.build.targets.wheel]
+packages = ["mlip"]
+
+[tool.uv]
+cache-keys = [{ file = "pyproject.toml" }, { file = "mlip/**/*.py" }]

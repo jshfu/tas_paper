@@ -1,0 +1,4 @@
+# Preserve upstream bytes, including whitespace in the parameter tables.
+top_all36*.rtf -text -whitespace
+par_all36*.prm -text -whitespace
+toppar_water_ions.str -text -whitespace

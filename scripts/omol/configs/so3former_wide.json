@@ -1,0 +1,38 @@
+{
+  "model_config": {
+    "init_function": "init_so3former",
+    "num_features": 512,
+    "degree_dimensions": [
+      512,
+      512,
+      512
+    ],
+    "geom_shift_dimensions_ev": [
+      2,
+      2,
+      2
+    ],
+    "geom_shift_dimensions_ylm": [
+      2,
+      2,
+      2
+    ],
+    "eq_feature_message": true,
+    "use_charge_embed": true,
+    "use_spin_embed": true,
+    "iv_dynamic_block_count": 1,
+    "iv_low_rank_dimension": 6,
+    "interaction_dimension": 128,
+    "spectral_mixing": true,
+    "fused_messages": true
+  },
+  "training_config": {
+    "seed": 5,
+    "epochs": 10,
+    "batch_size": 128,
+    "constant_rate": true,
+    "clip_norm": 100.0,
+    "energy_weight": 10.0,
+    "force_weight": 5.0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "scaling": "d6473ce3-479d-41f3-b374-d410b86dee35",
+  "spice": "7450cff9-8f53-49c7-8607-d44bde76d715",
+  "density": "477b3cce-09f9-472f-965f-c0863c10d0f6",
+  "h200": "22f1ea58-e68e-4e34-a603-26ae783abd67",
+  "gas": "c20d315b-393c-4e72-8280-36988ecc7d85",
+  "spice_sweep": [
+    "54ec7f06-31fa-4163-984d-df5cb76ed8d7",
+    "355d993d-04c4-46cc-9eda-d2744719d494",
+    "210eaa35-980a-4a27-9158-6e3ba2c045b9",
+    "362e8ef6-39cd-402f-bdf2-983aedd2f255",
+    "c2a4d04f-60ef-4ed5-acd3-a358c2ee59da",
+    "2f8073a6-593a-407b-b37a-4a0667d668f5",
+    "3af54b94-471f-4780-a549-237412cd5673",
+    "b7d8ebb5-dde3-42a1-8bae-7b9a43a35f2d",
+    "6403b084-6dbf-43aa-8064-25f7c4410a0f",
+    "d892ca8f-5a12-4701-8da8-4d407f80ee40",
+    "41997f12-0ff2-4784-a0b4-4466b9b0a5e1",
+    "05bff830-0e34-4752-bd47-d8448d7bedde",
+    "d1b02f1b-f887-44a4-95b0-90df2a6ddd6b",
+    "e1970ebb-e028-462e-9aee-2a0a23d36dd5",
+    "18723497-bf23-44a6-b554-dc0071bc73f1",
+    "ffd8ee4a-11ce-426e-93e2-3fa4d2be7ad5"
+  ],
+  "liquid_start": "59374b87-899f-459a-ac8b-7cbedaa8bce9",
+  "gas_start": "a85d5eae-1c0b-4e85-9c4f-e62ee23915a5",
+  "gas_replicas": "5ca6b305-63a3-4e06-82cd-73c6dee4d9b9",
+  "chair_replicas": "5aea25e1-8ef6-424a-ad2f-cc861bc433b4",
+  "chair_liquid": "39f32d37-9c79-47b6-a682-773e806bafa9",
+  "water_277": "63b7a775-0571-409d-a8a4-d3adfa29cb37",
+  "water_313": "aa8c27ac-e492-412e-9f20-80685fa563d1",
+  "water_333": "1d560dbb-abe8-422d-854c-173cf9d57d14"
+}

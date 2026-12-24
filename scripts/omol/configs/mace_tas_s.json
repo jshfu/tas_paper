@@ -1,0 +1,18 @@
+{
+  "model_config": {
+    "init_function": "init_mace_scaling",
+    "cutoff": 5.0,
+    "variant": "tas",
+    "channels": 32,
+    "tas_size": "S"
+  },
+  "training_config": {
+    "seed": 5,
+    "epochs": 10,
+    "batch_size": 64,
+    "constant_rate": true,
+    "clip_norm": 100.0,
+    "energy_weight": 10.0,
+    "force_weight": 5.0
+  }
+}

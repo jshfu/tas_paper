@@ -1,0 +1,50 @@
+{
+  "model_config": {
+    "init_function": "init_so3former",
+    "cutoff": 4.5,
+    "so3lr": true,
+    "num_features": 96,
+    "degree_dimensions": [
+      24,
+      16,
+      8
+    ],
+    "geom_shift_dimensions_ev": [
+      2,
+      2,
+      2
+    ],
+    "geom_shift_dimensions_ylm": [
+      2,
+      2,
+      2
+    ],
+    "interaction_dimension": 64,
+    "iv_low_rank_dimension": 6,
+    "iv_dynamic_block_count": 6,
+    "tp_hidden_channels": 24,
+    "tp_symmetric": true,
+    "eq_low_rank_dimensions": [
+      12,
+      8,
+      4
+    ],
+    "eq_low_rank_dimensions_out": [
+      12,
+      8,
+      4
+    ],
+    "eq_feature_message": true,
+    "use_charge_embed": true,
+    "use_spin_embed": true
+  },
+  "training_config": {
+    "seed": 99,
+    "epochs": 40,
+    "energy_weight": 0.0,
+    "force_weight": 10.0,
+    "dipole_weight": 1.0,
+    "hirshfeld_weight": 1.0,
+    "decay_rate": 0.85
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "so3former_s": {
+    "num_layers": 3,
+    "num_features": 48,
+    "degree_dimensions": [
+      12,
+      12,
+      8
+    ],
+    "degrees": [
+      1,
+      2,
+      3
+    ],
+    "cutoff": 5.0,
+    "cutoff_fn": "cosine",
+    "radial_basis_fn": "physnet",
+    "num_radial_basis_fn": 32,
+    "use_charge_embed": true,
+    "use_spin_embed": true,
+    "use_les": false,
+    "use_zbl_repulsion": true,
+    "tp_channel_mix_before_gate": true,
+    "tp_hidden_channels": 32,
+    "interaction_dimension": 128,
+    "iv_low_rank_dimension": 4,
+    "eq_low_rank_dimensions": null
+  },
+  "so3former_m": {
+    "num_layers": 3,
+    "num_features": 96,
+    "degree_dimensions": [
+      24,
+      16,
+      8
+    ],
+    "degrees": [
+      1,
+      2,
+      3
+    ],
+    "cutoff": 5.0,
+    "cutoff_fn": "cosine",
+    "radial_basis_fn": "physnet",
+    "num_radial_basis_fn": 32,
+    "use_charge_embed": true,
+    "use_spin_embed": true,
+    "use_les": false,
+    "use_zbl_repulsion": true,
+    "tp_channel_mix_before_gate": true,
+    "tp_hidden_channels": 64,
+    "interaction_dimension": 128,
+    "iv_low_rank_dimension": 6,
+    "eq_low_rank_dimensions": [
+      12,
+      8,
+      4
+    ]
+  },
+  "so3former": {
+    "num_layers": 6,
+    "num_features": 128,
+    "degree_dimensions": [
+      64,
+      64,
+      64
+    ],
+    "degrees": [
+      1,
+      2,
+      3
+    ],
+    "cutoff": 6.0,
+    "cutoff_fn": "cosine",
+    "radial_basis_fn": "physnet",
+    "num_radial_basis_fn": 32,
+    "use_charge_embed": true,
+    "use_spin_embed": true,
+    "use_les": false,
+    "use_zbl_repulsion": false,
+    "tp_channel_mix_before_gate": null,
+    "tp_hidden_channels": 128,
+    "interaction_dimension": 1024,
+    "iv_low_rank_dimension": 6,
+    "eq_low_rank_dimensions": [
+      16,
+      16,
+      12
+    ]
+  }
+}

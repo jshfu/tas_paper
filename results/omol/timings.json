@@ -1,0 +1,92 @@
+{
+  "mace": {
+    "num_params": 51347434,
+    "gpu": "NVIDIA H200 NVL",
+    "energy_num_atoms": 9480,
+    "energy_time_median": 201.80879440158606,
+    "energy_time_std": 41.38181623185088,
+    "energy_edges": 833664,
+    "num_atoms": 7110,
+    "time_median": 423.6859517171979,
+    "time_std": 0.12935146980251794,
+    "edges": 625248
+  },
+  "so3former": {
+    "num_params": 51931768,
+    "gpu": "NVIDIA H200 NVL",
+    "energy_num_atoms": 9480,
+    "energy_time_median": 79.17816825211048,
+    "energy_time_std": 0.03852704005255772,
+    "energy_edges": 833664,
+    "num_atoms": 7110,
+    "time_median": 124.89633187651634,
+    "time_std": 0.020363303059056818,
+    "edges": 625248
+  },
+  "so3former_s": {
+    "num_params": 706810,
+    "gpu": "NVIDIA H200 NVL",
+    "energy_num_atoms": 9480,
+    "energy_time_median": 4.801207594573498,
+    "energy_time_std": 0.007464788933612587,
+    "energy_edges": 487792,
+    "num_atoms": 7110,
+    "time_median": 9.478270635008812,
+    "time_std": 0.05164678375778672,
+    "edges": 365844
+  },
+  "so3former_m": {
+    "num_params": 2120850,
+    "gpu": "NVIDIA H200 NVL",
+    "energy_num_atoms": 9480,
+    "energy_time_median": 10.537250712513924,
+    "energy_time_std": 0.006259462353273278,
+    "energy_edges": 487792,
+    "num_atoms": 7110,
+    "time_median": 18.126295506954193,
+    "time_std": 0.09274244980989932,
+    "edges": 365844
+  },
+  "esen_md_d": {
+    "num_params": 50671234,
+    "gpu": "NVIDIA H200 NVL",
+    "energy_num_atoms": 9480,
+    "energy_time_median": 1241.7196491733193,
+    "energy_time_std": 0.4139113840549309,
+    "energy_edges": 294088,
+    "max_neighbors": 30,
+    "neighbor_policy": "fairchem_2.2_non_strict",
+    "num_atoms": 7110,
+    "time_median": 931.0079907998443,
+    "time_std": 0.24359840911549283,
+    "edges": 220566
+  },
+  "esen_sm_d": {
+    "num_params": 6333058,
+    "gpu": "NVIDIA H200 NVL",
+    "energy_num_atoms": 9480,
+    "energy_time_median": 171.00687362253666,
+    "energy_time_std": 0.061272479011441484,
+    "energy_edges": 294088,
+    "max_neighbors": 30,
+    "neighbor_policy": "fairchem_2.2_non_strict",
+    "num_atoms": 7110,
+    "time_median": 129.40257620066404,
+    "time_std": 0.030892904800533545,
+    "edges": 220566
+  },
+  "esen_sm_cons": {
+    "num_params": 6332801,
+    "gpu": "NVIDIA H200 NVL",
+    "energy_num_atoms": 9480,
+    "energy_time_median": 485.9258633106947,
+    "energy_time_std": 0.0940916767515138,
+    "energy_edges": 833664,
+    "max_neighbors": null,
+    "neighbor_policy": "full_cutoff",
+    "num_atoms": 7110,
+    "time_median": 809.5132922753692,
+    "time_std": 0.4456267630637528,
+    "edges": 625248
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "model_config": {
+    "init_function": "init_so3former",
+    "num_layers": 2,
+    "num_features": 96,
+    "cutoff": 6.0,
+    "degree_dimensions": [48, 32, 16],
+    "geom_shift_dimensions_ev": [2, 2, 2],
+    "geom_shift_dimensions_ylm": [2, 2, 2],
+    "interaction_dimension": 256,
+    "iv_low_rank_dimension": 6,
+    "iv_dynamic_block_count": 6,
+    "eq_feature_message": true,
+    "eq_low_rank_dimensions": [12, 8, 4],
+    "eq_low_rank_dimensions_out": [12, 8, 4],
+    "tp_hidden_channels": 96,
+    "tp_symmetric": true,
+    "use_les": true,
+    "les_kspace_method": null
+  },
+  "training_config": {
+    "force_weight": 1.0,
+    "stage_two": {
+      "start_epoch": 150,
+      "energy_weight": 0.3
+    }
+  }
+}

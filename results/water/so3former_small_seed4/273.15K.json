@@ -1,0 +1,21 @@
+{
+  "trajectory": "data/md/water/trajectories/so3former_small_seed4/273.15K/npt.h5",
+  "first_frame": 2000,
+  "stop_frame_exclusive": 22000,
+  "rdf_stride": 20,
+  "density_g_cm3": 0.9943284109286527,
+  "block_means": [
+    0.9954828958628663,
+    0.9946233723275982,
+    0.9936338038464568,
+    0.9935735716776891
+  ],
+  "block_sd": 0.0009077626311663268,
+  "standard_error": 0.0004538813155831634,
+  "model": "so3former_small_seed4",
+  "temperature_K": 273.15,
+  "periodic_diffusion_1e9_m2_s": 1.1711459906605977,
+  "periodic_diffusion_block_sd_1e9_m2_s": 0.05275150455317349,
+  "diffusion_1e9_m2_s": 1.3100238481448652,
+  "diffusion_block_sd_1e9_m2_s": 0.05277591894723277
+}

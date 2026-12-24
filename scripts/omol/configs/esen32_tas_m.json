@@ -1,0 +1,20 @@
+{
+  "model_config": {
+    "init_function": "init_mlip_scaling",
+    "cutoff": 5.0,
+    "architecture": "esen",
+    "variant": "tas",
+    "unrestricted_tas": false,
+    "esen_num_channels": 32,
+    "tas_size": "M"
+  },
+  "training_config": {
+    "seed": 5,
+    "epochs": 10,
+    "batch_size": 128,
+    "constant_rate": true,
+    "clip_norm": 100.0,
+    "energy_weight": 10.0,
+    "force_weight": 5.0
+  }
+}

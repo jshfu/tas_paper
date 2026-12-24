@@ -1,0 +1,7 @@
+* AQP1 POPE torsion, mapped from CG321 CG2D1 CG2D2O HGA4 in July 2024 par_all36_cgenff.prm
+* See README.md for the simulation-specific atom-type mapping.
+*
+
+DIHEDRALS
+CTL2 CEL1 CEL1 HEL1    6.0  2  180.0
+END

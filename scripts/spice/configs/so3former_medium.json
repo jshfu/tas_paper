@@ -1,0 +1,18 @@
+{
+  "model_config": {
+    "init_function": "init_so3former",
+    "num_features": 96,
+    "degree_dimensions": [24, 16, 8],
+    "geom_shift_dimensions_ev": [4, 4, 4],
+    "geom_shift_dimensions_ylm": [4, 4, 4],
+    "interaction_dimension": 128,
+    "iv_low_rank_dimension": 6,
+    "iv_dynamic_block_count": 6,
+    "eq_feature_message": true,
+    "eq_low_rank_dimensions": [12, 8, 4],
+    "eq_low_rank_dimensions_out": [12, 8, 4],
+    "tp_hidden_channels": 64,
+    "tp_symmetric": true
+  },
+  "training_config": {}
+}

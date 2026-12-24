@@ -1,0 +1,37 @@
+{
+  "checkpoint": "ckpt_epoch_79",
+  "released_parameters": {
+    "esen_sm_d": 6333058,
+    "esen_sm_cons": 6332801,
+    "esen_md_d": 50671234,
+    "mace": 51347434
+  },
+  "total": 51931768,
+  "tas": 50380032,
+  "rest": 1551736,
+  "tas_by_layer": {
+    "layers_0": 8400768,
+    "layers_1": 8400768,
+    "layers_2": 8400768,
+    "layers_3": 8400768,
+    "layers_4": 8400768,
+    "layers_5": 8376192
+  },
+  "allocation": {
+    "so3former": {
+      "GSA": 48410880,
+      "GTC": 1969152,
+      "Backbone": 1551736
+    },
+    "so3former_s": {
+      "GSA": 524496,
+      "GTC": 63872,
+      "Backbone": 118442
+    },
+    "so3former_m": {
+      "GSA": 1455072,
+      "GTC": 237312,
+      "Backbone": 428466
+    }
+  }
+}
